@@ -1,7 +1,7 @@
 # Add your requirements here
 fastapi
 uvicorn
-pydanti[all]
+pydantic[all]
 sqlmodel
 pymysql
 python-dotenv
