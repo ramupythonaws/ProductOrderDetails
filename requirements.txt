@@ -1,0 +1,11 @@
+# Add your requirements here
+fastapi
+uvicorn
+pydanti[all]
+sqlmodel
+pymysql
+python-dotenv
+structlog
+python-jose[cryptography] 
+passlib[bcrypt] 
+python-multipart
